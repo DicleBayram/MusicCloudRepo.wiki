@@ -1,1 +1,1 @@
-![ER diagram](https://drive.google.com/open?id=1KfzcbQKBxogPBbDyFZ8NK8Nf2NYbBIDO)
+![ER diagram](https://drive.google.com/file/d/1KfzcbQKBxogPBbDyFZ8NK8Nf2NYbBIDO/view?usp=sharing)
