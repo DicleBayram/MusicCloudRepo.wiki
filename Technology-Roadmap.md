@@ -8,5 +8,5 @@ We do not have a deadline. Therefore, it can be extended. We will close the proj
 
 There are user stories that typical sharing system has. We will implement all stories and new features as well.
 
-We do not have a deployment plan yet. We will figure out after a while.
+We do not have a deployment plan yet. We will decide after a while.
 
